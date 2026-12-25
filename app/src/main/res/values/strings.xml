@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">栖光校园</string>
+    <string name="widget_title">528 · 照明5层</string>
+    <string name="loading">--.-</string>
+    <string name="unit">度</string>
+    <string name="sub_loading">正在读取剩余电量…</string>
+    <string name="sub_error">读取失败，点右上角刷新</string>
+    <string name="refresh">刷新</string>
+    <string name="widget_desc">显示宿舍剩余电量，快没电时提醒</string>
+    <string name="tap_hint">点卡片去充值</string>
+</resources>

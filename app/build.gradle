@@ -1,0 +1,31 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "cn.wtc.dianfei"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "cn.wtc.dianfei"
+        minSdk 21
+        targetSdk 33
+        versionCode 6
+        versionName "1.5"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+// No third-party runtime dependencies: pure Android SDK + Java standard library.
+dependencies {
+}

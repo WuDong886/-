@@ -185,4 +185,3 @@ powershell -ExecutionPolicy Bypass -File scripts\build-windows.ps1 `
 源码以 [MIT License](LICENSE) 开源，欢迎学习、修改和二次开发。
 
 > 品牌说明：校名、校徽等标识的权利归原学校所有，不在 MIT 许可授权范围内；如用于公开分发或商业用途，请自行确认并遵守学校对名称与标识的使用要求。可替换为自己的图标与名称。
-
